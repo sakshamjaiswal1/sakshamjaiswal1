@@ -4,7 +4,7 @@
 ---
 
 ### 🚀 About Me
-- 🧑‍💻 Frontend Developer with 4+ years of experience
+- 🧑‍💻 Frontend Developer with 5+ years of experience
 - ⚛️ Specialized in **React**, **Next.js**, **TypeScript**
 - 🌐 Web3 & Blockchain enthusiast (Solidity, Ethers.js)
 - 🌱 Currently learning advanced backend patterns with **Node.js**, **Express**, and **MongoDB**
