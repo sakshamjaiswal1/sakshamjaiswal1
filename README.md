@@ -40,10 +40,8 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakshamjaiswal1&theme=tokyonight" alt="GitHub Profile Summary" width="100%" />
 </p>
 <p align="center">
-  <img height="195" width="515" src="https://github-readme-stats.vercel.app/api?username=sakshamjaiswal1&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img height="195" width="515" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshamjaiswal1&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakshamjaiswal1&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakshamjaiswal1&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
