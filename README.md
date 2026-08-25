@@ -12,6 +12,12 @@
 - 🌍 Open to **remote opportunities globally**
 - ✅ Delivered a wide range of successful projects across startups and DAOs
 
+### 💼 Products I've Contributed To
+- **[Sperax DAO](https://app.sperax.io/)** – Frontend Engineer building DeFi applications and blockchain-integrated products.
+- **[Chaquen](https://app.chaquen.io/)** – Built and scaled a Web3 platform with wallet integrations and real-time user experiences.
+- **[Mintify](https://app.mintify.com/)** – Developed NFT marketplace and trading interfaces focused on performance and scalability.
+- **[BullX](https://bullx.io/)** – Built real-time trading dashboards using TradingView, Firebase, and WebSocket-based data streams.
+
 ---
 
 ### 🛠️ Tech Stack
