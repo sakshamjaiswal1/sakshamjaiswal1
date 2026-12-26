@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 472" width="1200" height="472" role="img" aria-label="GitHub Engineering Telemetry Dashboard for sakshamjaiswal1">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#0d1426"/>
+      <stop offset="100%" stop-color="#090d1a"/>
+    </linearGradient>
+
+    <linearGradient id="tbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="tglowL" cx="12%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="tglowR" cx="88%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="tgrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="tclip">
+      <rect x="0" y="0" width="1200" height="472" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tclip)">
+    <!-- Canvas -->
+    <rect width="1200" height="472" fill="url(#tbg)"/>
+    <rect width="1200" height="472" fill="url(#tgrid)"/>
+    <rect width="1200" height="472" fill="url(#tglowL)"/>
+    <rect width="1200" height="472" fill="url(#tglowR)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#tbar)"/>
+
+    <!-- Top Telemetry Bar -->
+    <circle cx="48" cy="42" r="4.5" fill="#10b981"/>
+    <circle cx="48" cy="42" r="4.5" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.7">
+      <animate attributeName="r" values="4.5;9.5;4.5" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="46.5" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.8">
+      LIVE GITHUB TELEMETRY  ·  @sakshamjaiswal1
+    </text>
+    <rect x="866" y="27" width="298" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#1e293b" stroke-width="1"/>
+    <text x="1015" y="45" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      6 YRS ACTIVE  ·  SYNCED 2026-12-26
+    </text>
+
+    <!-- ROW 1: 4 Bento KPI Cards -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <!-- KPI 1: All-Time Contributions -->
+      <rect x="36" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+      <rect x="48" y="72" width="246" height="2.5" rx="1.25" fill="#38bdf8"/>
+      <text x="54" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ALL-TIME CONTRIBUTIONS</text>
+      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,829</text>
+      <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,382 in last 12 months</text>
+
+      <!-- KPI 2: Pull Requests Shipped -->
+      <rect x="322" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+      <rect x="334" y="72" width="246" height="2.5" rx="1.25" fill="#f97316"/>
+      <text x="340" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">PULL REQUESTS SHIPPED</text>
+      <text x="340" y="132" fill="#f8fafc" font-size="30" font-weight="800">788</text>
+      <text x="340" y="152" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">76 issues · enterprise &amp; OSS</text>
+
+      <!-- KPI 3: Repositories Owned -->
+      <rect x="608" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+      <rect x="620" y="72" width="246" height="2.5" rx="1.25" fill="#818cf8"/>
+      <text x="626" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">REPOSITORIES BUILT</text>
+      <text x="626" y="132" fill="#f8fafc" font-size="30" font-weight="800">67</text>
+      <text x="626" y="152" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">55 public · 12 private · 18 ★</text>
+
+      <!-- KPI 4: Active Ship Days & Streak -->
+      <rect x="894" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+      <rect x="906" y="72" width="246" height="2.5" rx="1.25" fill="#34d399"/>
+      <text x="912" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ACTIVE SHIP DAYS (12M)</text>
+      <text x="912" y="132" fill="#f8fafc" font-size="30" font-weight="800">189</text>
+      <text x="912" y="152" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">9d active streak · 283 peak/mo</text>
+    </g>
+
+    <!-- ROW 2 LEFT: Contribution Velocity Spline Card -->
+    <rect x="36" y="182" width="698" height="260" rx="14" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+    <text x="58" y="210" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+      Contribution Velocity · 12M
+    </text>
+    <text x="712" y="210" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+      2022: 250  ·  2023: 1.6k  ·  2024: 3.9k  ·  2025: 1.5k  ·  2026: 1.3k
+    </text>
+
+    <!-- Gridlines & Y-Axis -->
+    
+    <line x1="82" y1="396.0" x2="708" y2="396.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="72" y="400.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">0</text>
+    <line x1="82" y1="346.7" x2="708" y2="346.7" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="72" y="350.7" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">100</text>
+    <line x1="82" y1="297.3" x2="708" y2="297.3" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="72" y="301.3" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">200</text>
+    <line x1="82" y1="248.0" x2="708" y2="248.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="72" y="252.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">300</text>
+
+    <!-- Area & Glowing Line -->
+    <path d="M 82.0 377.7 C 94.5 373.3, 113.9 365.3, 138.9 357.5 C 163.9 349.7, 170.8 345.9, 195.8 342.2 C 220.9 338.5, 227.7 334.7, 252.7 340.7 C 277.8 346.8, 284.6 365.0, 309.6 369.9 C 334.7 374.7, 341.5 371.2, 366.5 362.9 C 391.6 354.7, 398.4 337.7, 423.5 332.4 C 448.5 327.0, 455.3 347.2, 480.4 338.8 C 505.4 330.3, 512.2 285.6, 537.3 293.9 C 562.3 302.1, 569.1 364.3, 594.2 376.3 C 619.2 388.2, 626.1 374.5, 651.1 348.1 C 676.1 321.8, 695.5 276.6, 708.0 256.4 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
+    <path d="M 82.0 377.7 C 94.5 373.3, 113.9 365.3, 138.9 357.5 C 163.9 349.7, 170.8 345.9, 195.8 342.2 C 220.9 338.5, 227.7 334.7, 252.7 340.7 C 277.8 346.8, 284.6 365.0, 309.6 369.9 C 334.7 374.7, 341.5 371.2, 366.5 362.9 C 391.6 354.7, 398.4 337.7, 423.5 332.4 C 448.5 327.0, 455.3 347.2, 480.4 338.8 C 505.4 330.3, 512.2 285.6, 537.3 293.9 C 562.3 302.1, 569.1 364.3, 594.2 376.3 C 619.2 388.2, 626.1 374.5, 651.1 348.1 C 676.1 321.8, 695.5 276.6, 708.0 256.4" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Data Nodes & X-Axis Labels -->
+    
+    <circle cx="82.0" cy="377.7" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="82.0" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jan</text>
+    <circle cx="138.9" cy="357.5" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="138.9" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Feb</text>
+    <circle cx="195.8" cy="342.2" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="195.8" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Mar</text>
+    <circle cx="252.7" cy="340.7" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="252.7" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Apr</text>
+    <circle cx="309.6" cy="369.9" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="309.6" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">May</text>
+    <circle cx="366.5" cy="362.9" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="366.5" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jun</text>
+    <circle cx="423.5" cy="332.4" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="423.5" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jul</text>
+    <circle cx="480.4" cy="338.8" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="480.4" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Aug</text>
+    <circle cx="537.3" cy="293.9" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="537.3" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Sep</text>
+    <circle cx="594.2" cy="376.3" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="594.2" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Oct</text>
+    <circle cx="651.1" cy="348.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="651.1" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Nov</text>
+    <circle cx="708.0" cy="256.4" r="8" fill="#f97316" fill-opacity="0.28">
+      <animate attributeName="r" values="6;11;6" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.35;0.08;0.35" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="708.0" cy="256.4" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
+    <text x="708.0" y="416" text-anchor="middle" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">Dec</text>
+
+    <!-- Peak Callout Pill -->
+    <rect x="616.0" y="234.0" width="78" height="22" rx="6" fill="#172038" stroke="#f97316" stroke-width="1"/>
+    <text x="655.0" y="248.5" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">
+      283 · Dec
+    </text>
+
+    <!-- ROW 2 RIGHT: Codebase Language Footprint Card -->
+    <rect x="750" y="182" width="414" height="260" rx="14" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
+    <text x="774" y="210" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+      Codebase Footprint (By Bytes)
+    </text>
+    <text x="1140" y="210" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+      18.6 MB total
+    </text>
+    <text x="774" y="228" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+      Public + private repos · TypeScript #1 · Rust #2
+    </text>
+
+    <!-- Segmented Capsule Bar -->
+    <g>
+      <rect x="774.0" y="242" width="213.4" height="12" rx="4" fill="#38bdf8"/>
+      <rect x="990.4" y="242" width="41.9" height="12" rx="4" fill="#f97316"/>
+      <rect x="1035.4" y="242" width="32.8" height="12" rx="4" fill="#facc15"/>
+      <rect x="1071.1" y="242" width="24.5" height="12" rx="4" fill="#34d399"/>
+      <rect x="1098.7" y="242" width="19.8" height="12" rx="4" fill="#fb7185"/>
+      <rect x="1121.5" y="242" width="18.5" height="12" rx="4" fill="#a78bfa"/>
+    </g>
+
+    <!-- Language Breakdown List -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      
+      <circle cx="780" cy="274" r="4.2" fill="#38bdf8"/>
+      <text x="794" y="278" fill="#e2e8f0" font-size="12.5" font-weight="600">TypeScript</text>
+      <rect x="916" y="270" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="270" width="63.2" height="6" rx="3" fill="#38bdf8"/>
+      <text x="1078" y="278" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">60.8%</text>
+      <text x="1142" y="278" text-anchor="end" fill="#64748b" font-size="11">11.3 MB</text>
+      <circle cx="780" cy="300" r="4.2" fill="#f97316"/>
+      <text x="794" y="304" fill="#e2e8f0" font-size="12.5" font-weight="600">Rust</text>
+      <rect x="916" y="296" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="296" width="12.4" height="6" rx="3" fill="#f97316"/>
+      <text x="1078" y="304" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">11.9%</text>
+      <text x="1142" y="304" text-anchor="end" fill="#64748b" font-size="11">2.2 MB</text>
+      <circle cx="780" cy="326" r="4.2" fill="#facc15"/>
+      <text x="794" y="330" fill="#e2e8f0" font-size="12.5" font-weight="600">JavaScript</text>
+      <rect x="916" y="322" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="322" width="9.7" height="6" rx="3" fill="#facc15"/>
+      <text x="1078" y="330" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">9.3%</text>
+      <text x="1142" y="330" text-anchor="end" fill="#64748b" font-size="11">1.7 MB</text>
+      <circle cx="780" cy="352" r="4.2" fill="#34d399"/>
+      <text x="794" y="356" fill="#e2e8f0" font-size="12.5" font-weight="600">SQL / PLpgSQL</text>
+      <rect x="916" y="348" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="348" width="8.0" height="6" rx="3" fill="#34d399"/>
+      <text x="1078" y="356" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">7.0%</text>
+      <text x="1142" y="356" text-anchor="end" fill="#64748b" font-size="11">1.3 MB</text>
+      <circle cx="780" cy="378" r="4.2" fill="#fb7185"/>
+      <text x="794" y="382" fill="#e2e8f0" font-size="12.5" font-weight="600">HTML</text>
+      <rect x="916" y="374" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="374" width="8.0" height="6" rx="3" fill="#fb7185"/>
+      <text x="1078" y="382" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">5.7%</text>
+      <text x="1142" y="382" text-anchor="end" fill="#64748b" font-size="11">1.1 MB</text>
+      <circle cx="780" cy="404" r="4.2" fill="#a78bfa"/>
+      <text x="794" y="408" fill="#e2e8f0" font-size="12.5" font-weight="600">CSS / SCSS</text>
+      <rect x="916" y="400" width="104" height="6" rx="3" fill="#131e36"/>
+      <rect x="916" y="400" width="8.0" height="6" rx="3" fill="#a78bfa"/>
+      <text x="1078" y="408" text-anchor="end" fill="#f8fafc" font-size="12" font-weight="700">5.3%</text>
+      <text x="1142" y="408" text-anchor="end" fill="#64748b" font-size="11">979 KB</text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="470.5" rx="17.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

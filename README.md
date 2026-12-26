@@ -245,13 +245,9 @@ A full-stack **Rust + React 19** quantitative research, multi-exchange algorithm
 <a id="github-telemetry"></a>
 ### 📊 GitHub Telemetry
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakshamjaiswal1&theme=tokyonight" alt="GitHub Profile Summary" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakshamjaiswal1&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakshamjaiswal1&theme=tokyonight" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="./assets/telemetry.svg" alt="Live GitHub Engineering Telemetry — 8,829 Contributions, 788 PRs, 67 Repos, TypeScript & Rust Footprint" width="100%" />
+</div>
 
 ---
 
