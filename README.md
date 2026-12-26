@@ -35,7 +35,7 @@ I'm a **Senior Software Engineer** (**5+ years of experience**, B.Tech from **NI
 
 - 🦀 **Flagship Focus — Rust Systems, Quant Trading & MCP:** Built a full-stack **Rust (Edition 2024) + React 19** multi-exchange quantitative trading engine, backtesting lab, and **15-tool Model Context Protocol (MCP)** server with native compiled binaries and real-time SSE streaming.
 - 🏢 **Enterprise, Travel Commerce & Web3:** Shipped enterprise white-label travel platforms (**Unravel Book**, **Tawuniya**), production DeFi stablecoins (**Sperax USDs**), WebSocket trading dashboards (**BullX**), NFT marketplaces (**Mintify**), a **10K+ DAU** NFT Chrome Extension (**Magically**), and cross-platform **React Native** apps.
-- 🧪 **Relentless Weekend Builder:** On the side, I build and deploy full multi-tenant SaaS systems (Nx monorepos, Postgres 17 RLS, Three.js 3D WebGL, on-device Whisper ONNX WASM AI, Rust local-first tooling) running across **9 live production domains**.
+- 🧪 **Relentless Weekend Builder:** On the side, I build and ship full-stack web apps and developer tools (React 19, Postgres RLS, Three.js 3D WebGL, on-device Whisper ONNX WASM AI, Rust local-first tooling).
 - 🌍 **Open Globally** to high-leverage remote Staff/Senior engineering roles, Rust/AI systems teams, and ambitious technical collaborations.
 
 ---
@@ -143,37 +143,33 @@ A full-stack **Rust + React 19** quantitative research, multi-exchange algorithm
 <a id="side-projects-lab"></a>
 ### 🧪 Personal Side Projects & Weekend Engineering Lab
 
-> Independent after-hours & hobby builds where I experiment with multi-tenant Postgres RLS, spatial 3D WebGL, on-device WASM AI, and local-first Rust tooling — **9 domains live in production** ([full showcase at services.shiftold.in ↗](https://services.shiftold.in/)).
+> Independent after-hours & hobby builds where I experiment with Postgres RLS, spatial 3D WebGL, on-device WASM AI, and local-first Rust tooling.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🚚 Dispatch OS — Multi-Tenant Fleet &amp; OTP Delivery PWA</h4>
+      <h4>🚚 HaulMitra — Fleet &amp; OTP Delivery PWA</h4>
       <p>
-        <a href="https://haulmitra.shiftold.in"><img src="https://img.shields.io/badge/LIVE-HaulMitra-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="HaulMitra" /></a>
-        <a href="https://rajconstruction.shiftold.in"><img src="https://img.shields.io/badge/LIVE-Aarohi%20Concrete-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Aarohi Concrete" /></a>
+        <a href="https://haulmitra.shiftold.in"><img src="https://img.shields.io/badge/LIVE-haulmitra.shiftold.in-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="HaulMitra" /></a>
       </p>
-      <p>White-label Nx + React 19 PWA sharing one Supabase backend (<b>39 SQL migrations</b>, <b>9 Edge Functions</b>, PGlite Postgres 17 RLS tests). Features an <b>on-device EN + Hindi/Hinglish Whisper ONNX WASM Voice Copilot</b> in Web Workers, Leaflet live GPS radar, zero-app customer/driver links, edge-verified 6-digit unloading OTPs, and UPI QR billing.</p>
+      <p>Full-stack React 19 + Supabase PWA (<b>39 SQL migrations</b>, <b>9 Edge Functions</b>, PGlite Postgres 17 RLS tests). Features an <b>on-device EN + Hindi/Hinglish Whisper ONNX WASM Voice Copilot</b> in Web Workers, Leaflet live GPS radar, zero-app customer/driver links, edge-verified 6-digit unloading OTPs, and UPI QR billing.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏋️ Fitness Clubs OS — Multi-Tenant Gym Platform &amp; 3D Labs</h4>
+      <h4>🏋️ All Fitness — Gym OS &amp; Interactive 3D Workout Lab</h4>
       <p>
-        <a href="https://allfitness.shiftold.in"><img src="https://img.shields.io/badge/LIVE-All%20Fitness-f97316?style=flat-square&logo=vercel&logoColor=white" alt="All Fitness" /></a>
-        <a href="https://tejaswinifitness.shiftold.in"><img src="https://img.shields.io/badge/LIVE-Tejaswini%20Fitness-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Tejaswini Fitness" /></a>
+        <a href="https://allfitness.shiftold.in"><img src="https://img.shields.io/badge/LIVE-allfitness.shiftold.in-f97316?style=flat-square&logo=vercel&logoColor=white" alt="All Fitness" /></a>
         <a href="https://github.com/sakshamjaiswal1/fitness-clubs"><img src="https://img.shields.io/badge/REPO-GitHub-1e293b?style=flat-square&logo=github&logoColor=white" alt="Fitness Clubs Repo" /></a>
       </p>
-      <p>Single Nx + React 19 + Three.js codebase powering branded club storefronts &amp; branch-isolated admin ops (<b>15 SQL migrations</b>). Includes a <b>3D Barbell Lab</b>, Muscle Zone Explorer, 3D Diet Plate, live owner visual Website Editor, universal camera <code>jsQR</code> pass check-in, UPI PDF receipts, and bilingual diet/Reels hubs.</p>
+      <p>React 19 + Three.js + Supabase gym platform (<b>15 SQL migrations</b>) with an interactive <b>3D Barbell Lab</b>, Muscle Zone Explorer, 3D Diet Plate, live owner visual Website Editor, universal camera <code>jsQR</code> pass check-in, UPI PDF receipts, and bilingual diet &amp; Reels hubs.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏫 Digital Campus &amp; Multi-Tenant School ERP / CRM</h4>
+      <h4>🏫 G-Sky (Glimsky) — Digital Campus &amp; School ERP / CRM</h4>
       <p>
-        <a href="https://glimsky.shiftold.in"><img src="https://img.shields.io/badge/LIVE-G--Sky%20CRM-4f46e5?style=flat-square&logo=vercel&logoColor=white" alt="G-Sky CRM" /></a>
-        <a href="https://growing.shiftold.in"><img src="https://img.shields.io/badge/LIVE-Growing%20School-059669?style=flat-square&logo=vercel&logoColor=white" alt="Growing Public School" /></a>
-        <a href="https://creative.shiftold.in"><img src="https://img.shields.io/badge/LIVE-Creative%20School-be123c?style=flat-square&logo=vercel&logoColor=white" alt="Creative Public School" /></a>
+        <a href="https://glimsky.shiftold.in"><img src="https://img.shields.io/badge/LIVE-glimsky.shiftold.in-4f46e5?style=flat-square&logo=vercel&logoColor=white" alt="G-Sky CRM" /></a>
       </p>
-      <p>White-label business &amp; K-12 education ERP backed by <b>62 SQL migrations</b> &amp; <b>25 Edge Functions</b>. Ships interactive <b>3D School Campus v2</b>, <b>40-seat 3D classroom attendance</b>, 3D flip Student ID cards, admissions pipelines, timetables, exams, Razorpay/UPI recurring fees, workflow builder &amp; Playwright E2E tests.</p>
+      <p>Full-stack business &amp; K-12 campus ERP backed by <b>62 SQL migrations</b> &amp; <b>25 Edge Functions</b>. Ships interactive <b>3D School Campus v2</b>, <b>40-seat 3D classroom attendance</b>, 3D flip Student ID cards, admissions pipelines, timetables, exams, Razorpay/UPI recurring fees, workflow builder &amp; Playwright E2E tests.</p>
     </td>
     <td width="50%" valign="top">
       <h4>🔍 Scout — Local-First Rust Job Desk</h4>
@@ -186,40 +182,33 @@ A full-stack **Rust + React 19** quantitative research, multi-exchange algorithm
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧩 GSKY Monorepo &amp; GenZ Uttarakhand</h4>
+      <h4>🧩 GenZ Uttarakhand — EdTech Cohorts Platform</h4>
       <p>
-        <a href="https://www.genzuttarakhand.in"><img src="https://img.shields.io/badge/LIVE-GenZ%20Uttarakhand-06b6d4?style=flat-square&logo=vercel&logoColor=white" alt="GenZ Uttarakhand" /></a>
+        <a href="https://www.genzuttarakhand.in"><img src="https://img.shields.io/badge/LIVE-genzuttarakhand.in-06b6d4?style=flat-square&logo=vercel&logoColor=white" alt="GenZ Uttarakhand" /></a>
       </p>
-      <p>Layered <b>Nx 22 + pnpm</b> white-label React 19 platform with strict 4-layer module boundaries, Storybook component lab, and standalone embeddable <b>SDK widgets</b> powering educational cohorts at <code>genzuttarakhand.in</code>.</p>
+      <p>Layered <b>Nx 22 + pnpm</b> React 19 learning platform with strict 4-layer module boundaries, Storybook component lab, interactive cohort tracks, and standalone embeddable <b>SDK widgets</b>.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>🛍️ Tinley Retail &amp; Shiftold Studio</h4>
+      <h4>🛍️ Tinley — Full-Stack Retail Storefront &amp; Admin</h4>
       <p>
-        <a href="https://tinley-fe.vercel.app"><img src="https://img.shields.io/badge/LIVE-Tinley%20Commerce-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Tinley Storefront" /></a>
-        <a href="https://services.shiftold.in/"><img src="https://img.shields.io/badge/LIVE-Shiftold%203D%20Studio-818cf8?style=flat-square&logo=vercel&logoColor=white" alt="Shiftold Studio" /></a>
+        <a href="https://tinley-fe.vercel.app"><img src="https://img.shields.io/badge/LIVE-tinley--fe.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Tinley Storefront" /></a>
       </p>
-      <p>Full-stack retail storefront (catalogs, wishlists, checkout, loyalty rewards &amp; store locator) + unified ops console, alongside an interactive <b>Three.js 3D WebGL</b> showcase with live service sandboxes &amp; scope builder.</p>
+      <p>Full-stack retail storefront (catalogs, wishlists, checkout, loyalty rewards &amp; store locator) paired with a unified operations console for inventory, banners, offers &amp; orders.</p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>📋 Quick Directory: All 9 Live Side-Project Deployments &amp; Multi-Tenant Architecture Rigor</b></summary>
+<summary><b>📋 Quick Directory: Live Side-Project Deployments</b></summary>
 <br/>
 
-| Live App | Category | Core Engineering Rigor | URL |
+| Live App | Category | Core Engineering Highlights | URL |
 | :--- | :--- | :--- | :--- |
-| **HaulMitra** | Fleet &amp; OTP Dispatch OS | Local Whisper ONNX WASM Voice Copilot · Live GPS · 6-Digit Edge OTP | [haulmitra.shiftold.in ↗](https://haulmitra.shiftold.in) |
-| **Aarohi Concrete** | Site Material Dispatch OS | Shared Dispatch OS white-label build · UPI QR Billing · PDF Challans | [rajconstruction.shiftold.in ↗](https://rajconstruction.shiftold.in) |
-| **All Fitness** | Multi-Tenant Gym OS (Arena) | Three.js 3D Barbell Lab · QR Pass Check-In · Live Owner Visual Editor | [allfitness.shiftold.in ↗](https://allfitness.shiftold.in) |
-| **Tejaswini Fitness** | Multi-Tenant Gym OS (Studio) | Isolated tenant build · Shared Supabase RLS · Bilingual Diet &amp; Reels | [tejaswinifitness.shiftold.in ↗](https://tejaswinifitness.shiftold.in) |
-| **G-Sky (Glimsky)** | Unified CRM &amp; Ops Workspace | 62 SQL Migrations · 25 Edge Functions · Workflows &amp; Billing | [glimsky.shiftold.in ↗](https://glimsky.shiftold.in) |
-| **Growing Public School** | CBSE K-12 Digital Campus | Interactive 3D Campus v2 · 40-Seat 3D Attendance · Razorpay &amp; UPI | [growing.shiftold.in ↗](https://growing.shiftold.in) |
-| **Creative Public School** | STEAM Digital Campus ERP | White-label campus portal · 3D Flip ID Cards · Certificates &amp; Exams | [creative.shiftold.in ↗](https://creative.shiftold.in) |
-| **GenZ Uttarakhand** | EdTech Cohorts Portal | Layered Nx + pnpm Monorepo · Build-Time Theming · SDK Widgets | [genzuttarakhand.in ↗](https://www.genzuttarakhand.in) |
+| **HaulMitra** | Fleet &amp; OTP Delivery PWA | Local Whisper ONNX WASM Voice Copilot · Live GPS · 6-Digit Edge OTP | [haulmitra.shiftold.in ↗](https://haulmitra.shiftold.in) |
+| **All Fitness** | Gym OS &amp; 3D Lab | Three.js 3D Barbell Lab · Camera QR Check-In · Live Owner Visual Editor | [allfitness.shiftold.in ↗](https://allfitness.shiftold.in) |
+| **G-Sky (Glimsky)** | Digital Campus &amp; CRM | Interactive 3D Campus v2 · 40-Seat 3D Attendance · 62 Migrations · 25 Edge Fns | [glimsky.shiftold.in ↗](https://glimsky.shiftold.in) |
+| **GenZ Uttarakhand** | EdTech Cohorts Portal | Layered Nx + pnpm Monorepo · Storybook · Embeddable SDK Widgets | [genzuttarakhand.in ↗](https://www.genzuttarakhand.in) |
 | **Tinley** | Retail Storefront &amp; Admin | Mobile Checkout · Loyalty Rewards · Unified Inventory Ops Console | [tinley-fe.vercel.app ↗](https://tinley-fe.vercel.app) |
-
-- **Zero-Leak Multi-Tenancy:** Build-time white-label brand compilation (`--mode=prod.<slug>`), automated cross-brand string/asset leak checks, strict 3-tier design-token audits, composite org+branch foreign keys, zero-grant secret tables, and **PGlite Postgres 17 RLS isolation suites** in CI.
 
 </details>
 
@@ -237,7 +226,7 @@ A full-stack **Rust + React 19** quantitative research, multi-exchange algorithm
 | **AI, Agents &amp; Edge ML** | ![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol_MCP-0f172a?style=flat-square&logo=anthropic&logoColor=fb923c) ![rmcp Stdio Servers](https://img.shields.io/badge/rmcp_Stdio_Servers-0f172a?style=flat-square&logo=rust&logoColor=f97316) ![AI Tool Integration](https://img.shields.io/badge/AI_Agent_Tooling-0f172a?style=flat-square&logo=openai&logoColor=34d399) ![Whisper ONNX WASM](https://img.shields.io/badge/Whisper_ONNX_WASM-0f172a?style=flat-square&logo=webassembly&logoColor=a78bfa) ![Transformers.js](https://img.shields.io/badge/Transformers.js-0f172a?style=flat-square&logo=huggingface&logoColor=fbbf24) ![Web Workers](https://img.shields.io/badge/Web_Workers-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E) |
 | **Quant Trading &amp; Financial Systems** | ![Algorithmic Scanners](https://img.shields.io/badge/MA_%26_VWAP_%26_RSI_Scanners-0f172a?style=flat-square&logo=tradingview&logoColor=34d399) ![Backtesting Engines](https://img.shields.io/badge/Zero--Copy_Backtesting-0f172a?style=flat-square&logo=rust&logoColor=fb923c) ![Risk Controls](https://img.shields.io/badge/Risk_%26_Bracket_Orders-0f172a?style=flat-square&logo=rust&logoColor=fb7185) ![Binance Futures](https://img.shields.io/badge/Binance_USDT--M_Futures-0f172a?style=flat-square&logo=binance&logoColor=F0B90B) ![Delta Options](https://img.shields.io/badge/Delta_Options_%26_OI_Bias-0f172a?style=flat-square&logo=bitcoin&logoColor=f59e0b) ![Upstox NSE](https://img.shields.io/badge/Upstox_V3_NSE_Equities-0f172a?style=flat-square&logo=chartdotjs&logoColor=818cf8) ![Slack Alerts](https://img.shields.io/badge/Slack_Webhooks-0f172a?style=flat-square&logo=slack&logoColor=E01E5A) |
 | **Web3, DeFi &amp; Blockchain** | ![Wagmi](https://img.shields.io/badge/Wagmi-0f172a?style=flat-square&logo=ethereum&logoColor=38bdf8) ![Viem](https://img.shields.io/badge/Viem-0f172a?style=flat-square&logo=ethereum&logoColor=818cf8) ![Ethers.js](https://img.shields.io/badge/Ethers.js-0f172a?style=flat-square&logo=ethereum&logoColor=60a5fa) ![Web3.js](https://img.shields.io/badge/Web3.js-0f172a?style=flat-square&logo=web3dotjs&logoColor=f59e0b) ![Polygon EVM](https://img.shields.io/badge/Polygon_%26_EVM-0f172a?style=flat-square&logo=polygon&logoColor=a855f7) ![DeFi Stablecoins](https://img.shields.io/badge/DeFi_Yield_%26_Wallets-0f172a?style=flat-square&logo=ethereum&logoColor=34d399) ![NFT Analytics](https://img.shields.io/badge/NFT_Analytics_%26_Trading-0f172a?style=flat-square&logo=opensea&logoColor=38bdf8) |
-| **Databases &amp; Multi-Tenancy** | ![PostgreSQL 17](https://img.shields.io/badge/PostgreSQL_17_RLS-0f172a?style=flat-square&logo=postgresql&logoColor=60a5fa) ![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3ECF8E) ![SQLite](https://img.shields.io/badge/SQLite_SQLx_WAL-0f172a?style=flat-square&logo=sqlite&logoColor=38bdf8) ![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=47A248) ![Firebase](https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28) ![PGlite](https://img.shields.io/badge/PGlite_Isolation_Tests-0f172a?style=flat-square&logo=postgresql&logoColor=34d399) ![Multi-Tenant SaaS](https://img.shields.io/badge/White--Label_Multi--Tenancy-0f172a?style=flat-square&logo=databricks&logoColor=f97316) |
+| **Databases &amp; Security** | ![PostgreSQL 17](https://img.shields.io/badge/PostgreSQL_17_RLS-0f172a?style=flat-square&logo=postgresql&logoColor=60a5fa) ![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3ECF8E) ![SQLite](https://img.shields.io/badge/SQLite_SQLx_WAL-0f172a?style=flat-square&logo=sqlite&logoColor=38bdf8) ![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=47A248) ![Firebase](https://img.shields.io/badge/Firebase-0f172a?style=flat-square&logo=firebase&logoColor=FFCA28) ![PGlite](https://img.shields.io/badge/PGlite_Isolation_Tests-0f172a?style=flat-square&logo=postgresql&logoColor=34d399) |
 | **Monorepos, QA &amp; DevOps** | ![Nx Monorepos](https://img.shields.io/badge/Nx_Monorepos-0f172a?style=flat-square&logo=nx&logoColor=38bdf8) ![pnpm](https://img.shields.io/badge/pnpm_Workspaces-0f172a?style=flat-square&logo=pnpm&logoColor=F69220) ![Playwright E2E](https://img.shields.io/badge/Playwright_E2E-0f172a?style=flat-square&logo=testinglibrary&logoColor=2EAD33) ![Vitest](https://img.shields.io/badge/Vitest-0f172a?style=flat-square&logo=vitest&logoColor=a3e635) ![Jest](https://img.shields.io/badge/Jest_%26_RTL-0f172a?style=flat-square&logo=jest&logoColor=C21325) ![Rust Clippy & Audit](https://img.shields.io/badge/Cargo_Test_%26_Clippy_%26_Audit-0f172a?style=flat-square&logo=rust&logoColor=fb923c) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_CI_CD-0f172a?style=flat-square&logo=githubactions&logoColor=60a5fa) ![Release Please](https://img.shields.io/badge/Release--Please_SemVer-0f172a?style=flat-square&logo=github&logoColor=e2e8f0) ![Gitleaks](https://img.shields.io/badge/Gitleaks_Security-0f172a?style=flat-square&logo=github&logoColor=fb7185) ![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=38bdf8) ![Vercel](https://img.shields.io/badge/Vercel-0f172a?style=flat-square&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-0f172a?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=fbbf24) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05032) ![Postman](https://img.shields.io/badge/Postman-0f172a?style=flat-square&logo=postman&logoColor=FF6C37) ![Storybook](https://img.shields.io/badge/Storybook-0f172a?style=flat-square&logo=storybook&logoColor=FF4785) ![Figma](https://img.shields.io/badge/Figma-0f172a?style=flat-square&logo=figma&logoColor=f472b6) |
 
 ---

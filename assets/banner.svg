@@ -85,7 +85,7 @@
       Senior Full-Stack Engineer  ·  Rust Quant &amp; MCP  ·  Web3 / DeFi
     </text>
     <text x="48" y="210" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.2" font-weight="400">
-      Building native Rust trading engines, AI MCP servers, Web3 protocols &amp; multi-tenant SaaS.
+      Building native Rust trading engines, AI MCP servers, Web3 protocols &amp; full-stack web apps.
     </text>
 
     <!-- Bottom Metric Chips -->
@@ -107,8 +107,8 @@
 
       <!-- Chip 4 -->
       <rect x="588" y="242" width="144" height="44" rx="10" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
-      <text x="602" y="261" fill="#34d399" font-size="13.5" font-weight="700">9 LIVE APPS</text>
-      <text x="602" y="277" fill="#94a3b8" font-size="10.5">Side Projects Lab</text>
+      <text x="602" y="261" fill="#34d399" font-size="13.5" font-weight="700">SIDE LAB</text>
+      <text x="602" y="277" fill="#94a3b8" font-size="10.5">3D · Edge AI · PWA</text>
     </g>
 
     <!-- Right-side Terminal Telemetry Card -->
@@ -148,7 +148,7 @@
 
         <text x="772" y="225" fill="#fbbf24">side_lab</text>
         <text x="844" y="225" fill="#64748b">:</text>
-        <text x="858" y="225" fill="#e2e8f0">SaaS · 3D WebGL · Whisper AI</text>
+        <text x="858" y="225" fill="#e2e8f0">3D WebGL · Whisper AI · PWA</text>
 
         <line x1="772" y1="242" x2="1132" y2="242" stroke="#1e293b" stroke-width="1"/>
 
