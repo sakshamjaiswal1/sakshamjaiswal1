@@ -62,7 +62,7 @@
     </text>
     <rect x="866" y="27" width="298" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#1e293b" stroke-width="1"/>
     <text x="1015" y="45" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
-      6 YRS ACTIVE  ·  SYNCED 2026-12-27
+      6 YRS ACTIVE  ·  SYNCED 2026-12-28
     </text>
 
     <!-- ROW 1: 4 Bento KPI Cards -->
@@ -71,7 +71,7 @@
       <rect x="36" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
       <rect x="48" y="72" width="246" height="2.5" rx="1.25" fill="#38bdf8"/>
       <text x="54" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ALL-TIME CONTRIBUTIONS</text>
-      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,863</text>
+      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,901</text>
       <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,416 in last 12 months</text>
 
       <!-- KPI 2: Pull Requests Shipped -->
@@ -93,7 +93,7 @@
       <rect x="906" y="72" width="246" height="2.5" rx="1.25" fill="#34d399"/>
       <text x="912" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ACTIVE SHIP DAYS (12M)</text>
       <text x="912" y="132" fill="#f8fafc" font-size="30" font-weight="800">188</text>
-      <text x="912" y="152" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">10d active streak · 317 peak/mo</text>
+      <text x="912" y="152" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">10d active streak · 355 peak/mo</text>
     </g>
 
     <!-- ROW 2 LEFT: Contribution Velocity Spline Card -->
@@ -110,51 +110,51 @@
     <line x1="82" y1="396.0" x2="708" y2="396.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
     <text x="72" y="400.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">0</text>
     <line x1="82" y1="346.7" x2="708" y2="346.7" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
-    <text x="72" y="350.7" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">117</text>
+    <text x="72" y="350.7" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">133</text>
     <line x1="82" y1="297.3" x2="708" y2="297.3" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
-    <text x="72" y="301.3" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">233</text>
+    <text x="72" y="301.3" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">267</text>
     <line x1="82" y1="248.0" x2="708" y2="248.0" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
-    <text x="72" y="252.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">350</text>
+    <text x="72" y="252.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">400</text>
 
     <!-- Area & Glowing Line -->
-    <path d="M 82.0 380.4 C 94.5 376.5, 113.9 369.7, 138.9 363.0 C 163.9 356.3, 170.8 353.1, 195.8 349.9 C 220.9 346.7, 227.7 343.4, 252.7 348.6 C 277.8 353.8, 284.6 369.4, 309.6 373.6 C 334.7 377.8, 341.5 374.7, 366.5 367.7 C 391.6 360.6, 398.4 346.0, 423.5 341.5 C 448.5 336.9, 455.3 354.2, 480.4 346.9 C 505.4 339.7, 512.2 301.4, 537.3 308.5 C 562.3 315.5, 569.1 368.9, 594.2 379.1 C 619.2 389.3, 626.1 380.8, 651.1 355.0 C 676.1 329.2, 695.5 282.4, 708.0 262.0 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
-    <path d="M 82.0 380.4 C 94.5 376.5, 113.9 369.7, 138.9 363.0 C 163.9 356.3, 170.8 353.1, 195.8 349.9 C 220.9 346.7, 227.7 343.4, 252.7 348.6 C 277.8 353.8, 284.6 369.4, 309.6 373.6 C 334.7 377.8, 341.5 374.7, 366.5 367.7 C 391.6 360.6, 398.4 346.0, 423.5 341.5 C 448.5 336.9, 455.3 354.2, 480.4 346.9 C 505.4 339.7, 512.2 301.4, 537.3 308.5 C 562.3 315.5, 569.1 368.9, 594.2 379.1 C 619.2 389.3, 626.1 380.8, 651.1 355.0 C 676.1 329.2, 695.5 282.4, 708.0 262.0" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.5, 695.5 285.7, 708.0 264.6 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
+    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.5, 695.5 285.7, 708.0 264.6" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Data Nodes & X-Axis Labels -->
     
-    <circle cx="82.0" cy="380.4" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="82.0" cy="382.3" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="82.0" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jan</text>
-    <circle cx="138.9" cy="363.0" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="138.9" cy="367.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="138.9" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Feb</text>
-    <circle cx="195.8" cy="349.9" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="195.8" cy="355.7" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="195.8" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Mar</text>
-    <circle cx="252.7" cy="348.6" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="252.7" cy="354.6" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="252.7" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Apr</text>
-    <circle cx="309.6" cy="373.6" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="309.6" cy="376.4" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="309.6" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">May</text>
-    <circle cx="366.5" cy="367.7" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="366.5" cy="371.2" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="366.5" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jun</text>
-    <circle cx="423.5" cy="341.5" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="423.5" cy="348.3" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="423.5" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jul</text>
-    <circle cx="480.4" cy="346.9" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="480.4" cy="353.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="480.4" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Aug</text>
-    <circle cx="537.3" cy="308.5" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="537.3" cy="319.4" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="537.3" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Sep</text>
-    <circle cx="594.2" cy="379.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="594.2" cy="381.2" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="594.2" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Oct</text>
-    <circle cx="651.1" cy="355.0" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="651.1" cy="360.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="651.1" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Nov</text>
-    <circle cx="708.0" cy="262.0" r="8" fill="#f97316" fill-opacity="0.28">
+    <circle cx="708.0" cy="264.6" r="8" fill="#f97316" fill-opacity="0.28">
       <animate attributeName="r" values="6;11;6" dur="2.2s" repeatCount="indefinite"/>
       <animate attributeName="fill-opacity" values="0.35;0.08;0.35" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="708.0" cy="262.0" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
+    <circle cx="708.0" cy="264.6" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
     <text x="708.0" y="416" text-anchor="middle" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">Dec</text>
 
     <!-- Peak Callout Pill -->
     <rect x="616.0" y="234.0" width="78" height="22" rx="6" fill="#172038" stroke="#f97316" stroke-width="1"/>
     <text x="655.0" y="248.5" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">
-      317 · Dec
+      355 · Dec
     </text>
 
     <!-- ROW 2 RIGHT: Codebase Language Footprint Card -->
