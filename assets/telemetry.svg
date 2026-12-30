@@ -62,7 +62,7 @@
     </text>
     <rect x="866" y="27" width="298" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#1e293b" stroke-width="1"/>
     <text x="1015" y="45" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
-      6 YRS ACTIVE  ·  SYNCED 2026-12-29
+      6 YRS ACTIVE  ·  SYNCED 2026-12-30
     </text>
 
     <!-- ROW 1: 4 Bento KPI Cards -->
@@ -71,8 +71,8 @@
       <rect x="36" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
       <rect x="48" y="72" width="246" height="2.5" rx="1.25" fill="#38bdf8"/>
       <text x="54" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ALL-TIME CONTRIBUTIONS</text>
-      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,901</text>
-      <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,416 in last 12 months</text>
+      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,902</text>
+      <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,417 in last 12 months</text>
 
       <!-- KPI 2: Pull Requests Shipped -->
       <rect x="322" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
@@ -92,8 +92,8 @@
       <rect x="894" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
       <rect x="906" y="72" width="246" height="2.5" rx="1.25" fill="#34d399"/>
       <text x="912" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ACTIVE SHIP DAYS (12M)</text>
-      <text x="912" y="132" fill="#f8fafc" font-size="30" font-weight="800">188</text>
-      <text x="912" y="152" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0d active streak · 355 peak/mo</text>
+      <text x="912" y="132" fill="#f8fafc" font-size="30" font-weight="800">189</text>
+      <text x="912" y="152" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1d active streak · 356 peak/mo</text>
     </g>
 
     <!-- ROW 2 LEFT: Contribution Velocity Spline Card -->
@@ -117,8 +117,8 @@
     <text x="72" y="252.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">400</text>
 
     <!-- Area & Glowing Line -->
-    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.5, 695.5 285.7, 708.0 264.6 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
-    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.5, 695.5 285.7, 708.0 264.6" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.4, 695.5 285.4, 708.0 264.3 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
+    <path d="M 82.0 382.3 C 94.5 379.0, 113.9 373.0, 138.9 367.1 C 163.9 361.3, 170.8 358.4, 195.8 355.7 C 220.9 352.9, 227.7 350.0, 252.7 354.6 C 277.8 359.1, 284.6 372.7, 309.6 376.4 C 334.7 380.1, 341.5 377.4, 366.5 371.2 C 391.6 365.0, 398.4 352.3, 423.5 348.3 C 448.5 344.3, 455.3 359.4, 480.4 353.1 C 505.4 346.7, 512.2 313.2, 537.3 319.4 C 562.3 325.6, 569.1 372.2, 594.2 381.2 C 619.2 390.2, 626.1 385.8, 651.1 360.1 C 676.1 334.4, 695.5 285.4, 708.0 264.3" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Data Nodes & X-Axis Labels -->
     
@@ -144,17 +144,17 @@
     <text x="594.2" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Oct</text>
     <circle cx="651.1" cy="360.1" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="651.1" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Nov</text>
-    <circle cx="708.0" cy="264.6" r="8" fill="#f97316" fill-opacity="0.28">
+    <circle cx="708.0" cy="264.3" r="8" fill="#f97316" fill-opacity="0.28">
       <animate attributeName="r" values="6;11;6" dur="2.2s" repeatCount="indefinite"/>
       <animate attributeName="fill-opacity" values="0.35;0.08;0.35" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="708.0" cy="264.6" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
+    <circle cx="708.0" cy="264.3" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
     <text x="708.0" y="416" text-anchor="middle" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">Dec</text>
 
     <!-- Peak Callout Pill -->
     <rect x="616.0" y="234.0" width="78" height="22" rx="6" fill="#172038" stroke="#f97316" stroke-width="1"/>
     <text x="655.0" y="248.5" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">
-      355 · Dec
+      356 · Dec
     </text>
 
     <!-- ROW 2 RIGHT: Codebase Language Footprint Card -->
