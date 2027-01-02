@@ -62,7 +62,7 @@
     </text>
     <rect x="866" y="27" width="298" height="28" rx="14" fill="#0f172a" fill-opacity="0.9" stroke="#1e293b" stroke-width="1"/>
     <text x="1015" y="45" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
-      7 YRS ACTIVE  ·  SYNCED 2027-01-01
+      7 YRS ACTIVE  ·  SYNCED 2027-01-02
     </text>
 
     <!-- ROW 1: 4 Bento KPI Cards -->
@@ -71,8 +71,8 @@
       <rect x="36" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
       <rect x="48" y="72" width="246" height="2.5" rx="1.25" fill="#38bdf8"/>
       <text x="54" y="96" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ALL-TIME CONTRIBUTIONS</text>
-      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,931</text>
-      <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,446 in last 12 months</text>
+      <text x="54" y="132" fill="#f8fafc" font-size="30" font-weight="800">8,942</text>
+      <text x="54" y="152" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1,457 in last 12 months</text>
 
       <!-- KPI 2: Pull Requests Shipped -->
       <rect x="322" y="72" width="270" height="94" rx="12" fill="#0b1222" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
@@ -102,7 +102,7 @@
       Contribution Velocity · 12M
     </text>
     <text x="712" y="210" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
-      2022: 250  ·  2023: 1.6k  ·  2024: 3.9k  ·  2025: 1.5k  ·  2026: 1.4k
+      2023: 1.6k  ·  2024: 3.9k  ·  2025: 1.5k  ·  2026: 1.4k  ·  2027: 13
     </text>
 
     <!-- Gridlines & Y-Axis -->
@@ -117,8 +117,8 @@
     <text x="72" y="252.0" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">400</text>
 
     <!-- Area & Glowing Line -->
-    <path d="M 82.0 367.1 C 94.5 364.6, 113.9 358.4, 138.9 355.7 C 163.9 352.9, 170.8 350.0, 195.8 354.6 C 220.9 359.1, 227.7 372.7, 252.7 376.4 C 277.8 380.1, 284.6 377.4, 309.6 371.2 C 334.7 365.0, 341.5 352.3, 366.5 348.3 C 391.6 344.3, 398.4 359.4, 423.5 353.1 C 448.5 346.7, 455.3 313.2, 480.4 319.4 C 505.4 325.6, 512.2 372.2, 537.3 381.2 C 562.3 390.2, 569.1 388.0, 594.2 360.1 C 619.2 332.2, 626.1 246.6, 651.1 254.3 C 676.1 262.0, 695.5 364.2, 708.0 395.3 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
-    <path d="M 82.0 367.1 C 94.5 364.6, 113.9 358.4, 138.9 355.7 C 163.9 352.9, 170.8 350.0, 195.8 354.6 C 220.9 359.1, 227.7 372.7, 252.7 376.4 C 277.8 380.1, 284.6 377.4, 309.6 371.2 C 334.7 365.0, 341.5 352.3, 366.5 348.3 C 391.6 344.3, 398.4 359.4, 423.5 353.1 C 448.5 346.7, 455.3 313.2, 480.4 319.4 C 505.4 325.6, 512.2 372.2, 537.3 381.2 C 562.3 390.2, 569.1 388.0, 594.2 360.1 C 619.2 332.2, 626.1 246.6, 651.1 254.3 C 676.1 262.0, 695.5 364.2, 708.0 395.3" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 82.0 367.1 C 94.5 364.6, 113.9 358.4, 138.9 355.7 C 163.9 352.9, 170.8 350.0, 195.8 354.6 C 220.9 359.1, 227.7 372.7, 252.7 376.4 C 277.8 380.1, 284.6 377.4, 309.6 371.2 C 334.7 365.0, 341.5 352.3, 366.5 348.3 C 391.6 344.3, 398.4 359.4, 423.5 353.1 C 448.5 346.7, 455.3 313.2, 480.4 319.4 C 505.4 325.6, 512.2 372.2, 537.3 381.2 C 562.3 390.2, 569.1 388.0, 594.2 360.1 C 619.2 332.2, 626.1 247.5, 651.1 254.3 C 676.1 261.1, 695.5 361.1, 708.0 391.2 L 708.0 396.0 L 82.0 396.0 Z" fill="url(#areaGrad)"/>
+    <path d="M 82.0 367.1 C 94.5 364.6, 113.9 358.4, 138.9 355.7 C 163.9 352.9, 170.8 350.0, 195.8 354.6 C 220.9 359.1, 227.7 372.7, 252.7 376.4 C 277.8 380.1, 284.6 377.4, 309.6 371.2 C 334.7 365.0, 341.5 352.3, 366.5 348.3 C 391.6 344.3, 398.4 359.4, 423.5 353.1 C 448.5 346.7, 455.3 313.2, 480.4 319.4 C 505.4 325.6, 512.2 372.2, 537.3 381.2 C 562.3 390.2, 569.1 388.0, 594.2 360.1 C 619.2 332.2, 626.1 247.5, 651.1 254.3 C 676.1 261.1, 695.5 361.1, 708.0 391.2" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Data Nodes & X-Axis Labels -->
     
@@ -148,7 +148,7 @@
     </circle>
     <circle cx="651.1" cy="254.3" r="4.5" fill="#f97316" stroke="#fff7ed" stroke-width="1.5"/>
     <text x="651.1" y="416" text-anchor="middle" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">Dec</text>
-    <circle cx="708.0" cy="395.3" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="708.0" cy="391.2" r="3" fill="#0b1222" stroke="#38bdf8" stroke-width="1.8"/>
     <text x="708.0" y="416" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">Jan</text>
 
     <!-- Peak Callout Pill -->
